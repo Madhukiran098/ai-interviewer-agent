@@ -1,0 +1,2 @@
+"""AI Interviewer application package."""
+
