@@ -46,7 +46,7 @@ In the app's **Settings → Secrets**, add the provider settings as TOML:
 
 ```toml
 GROQ_API_KEY = "your-groq-api-key"
-GROQ_MODEL = "llama-3.3-70b-versatile"
+GROQ_MODEL = "openai/gpt-oss-20b"
 BEYOND_PRESENCE_AGENT_ID = "your-managed-agent-id"
 ```
 

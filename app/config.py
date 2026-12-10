@@ -27,7 +27,7 @@ def _get_cors_origins():
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 GROQ_API_KEY = _get_setting("GROQ_API_KEY", "")
-GROQ_MODEL = _get_setting("GROQ_MODEL", "llama-3.3-70b-versatile")
+GROQ_MODEL = _get_setting("GROQ_MODEL", "openai/gpt-oss-20b")
 BEYOND_PRESENCE_API_KEY = _get_setting("BEYOND_PRESENCE_API_KEY", "")
 BEYOND_PRESENCE_AGENT_ID = _get_setting("BEYOND_PRESENCE_AGENT_ID", "")
 MAX_UPLOAD_SIZE_MB = int(_get_setting("MAX_UPLOAD_SIZE_MB", "5"))
