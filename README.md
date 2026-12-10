@@ -40,6 +40,18 @@ Open `http://localhost:8501`.
 
 Create an account from the landing page to access the interview application, or choose **Try Demo** to start without an account. Accounts are stored in the configured database and passwords are PBKDF2-hashed. Email ownership is not verified, password-reset emails are not configured, and account deletion is not yet available in the UI.
 
+## Deploy on Streamlit Community Cloud
+
+In the app's **Settings → Secrets**, add the provider settings as TOML:
+
+```toml
+GROQ_API_KEY = "your-groq-api-key"
+GROQ_MODEL = "llama-3.3-70b-versatile"
+BEYOND_PRESENCE_AGENT_ID = "your-managed-agent-id"
+```
+
+The app reads secrets from Streamlit Cloud and continues to support environment variables and local `.env` files. `DATABASE_URL` can also be supplied as a secret. Its default is a project-local SQLite file, which is not durable across Cloud restarts; use a persistent database for production records. Do not upload or replace the local `interview.db` as part of deployment.
+
 ## Run the FastAPI backend
 
 ```powershell

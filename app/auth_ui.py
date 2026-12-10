@@ -39,7 +39,7 @@ def render_auth_page(mode: str = "login") -> None:
         intro_col, auth_col = st.columns([1, 1], gap="large")
         with intro_col:
             st.markdown(
-                '<a class="auth-brand" href="?view=landing" target="_top">'
+                '<a class="auth-brand" href="?view=landing">'
                 '<span class="auth-brand-mark">AI</span><span>AI Interviewer</span></a>',
                 unsafe_allow_html=True,
             )
@@ -58,7 +58,7 @@ def render_auth_page(mode: str = "login") -> None:
         left, auth_col, right = st.columns([1, 1.8, 1])
         with auth_col:
             st.markdown(
-                '<a class="auth-brand" href="?view=landing" target="_top">'
+                '<a class="auth-brand" href="?view=landing">'
                 '<span class="auth-brand-mark">AI</span><span>AI Interviewer</span></a>',
                 unsafe_allow_html=True,
             )
@@ -125,21 +125,21 @@ def render_auth_page(mode: str = "login") -> None:
         if is_signup:
             st.markdown(
                 '<div class="auth-switch">Already have an account? '
-                '<a href="?view=login" target="_top">Log in</a></div>',
+                '<a href="?view=login">Log in</a></div>',
                 unsafe_allow_html=True,
             )
         else:
             st.markdown(
                 '<div class="auth-switch">New to AI Interviewer? '
-                '<a href="?view=signup" target="_top">Create an account</a></div>',
+                '<a href="?view=signup">Create an account</a></div>',
                 unsafe_allow_html=True,
             )
         st.markdown(
             '<div class="auth-divider"><span>or explore first</span></div>'
-            '<a class="auth-demo" href="?view=demo" target="_top">Try Demo <span>→</span></a>'
+            '<a class="auth-demo" href="?view=demo">Try Demo <span>→</span></a>'
             '<p class="auth-demo-caption">Start an interview without creating an account.</p>'
             + (
-                '<a class="auth-home" href="?view=landing" target="_top">Back to home</a>'
+                '<a class="auth-home" href="?view=landing">Back to home</a>'
                 if is_signup else ""
             ),
             unsafe_allow_html=True,

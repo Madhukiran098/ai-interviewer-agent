@@ -18,7 +18,7 @@ def _friendly_error_message(exc: Exception) -> str:
     error_type = type(exc).__name__.lower()
 
     if status_code == 401 or "authentication" in error_type:
-        return "Groq rejected the API key. Check that GROQ_API_KEY is valid in .env, then restart Streamlit."
+        return "Groq rejected the API key. Check GROQ_API_KEY in Streamlit secrets or your local .env file."
     if status_code == 403:
         return "Groq denied access. Check that this account and API key can use the configured model."
     if status_code == 429 or "ratelimit" in error_type:
@@ -43,7 +43,9 @@ def _read_prompt(name: str) -> str:
 
 def groq_json(prompt: str, system_prompt: str, max_retries: int = 1) -> dict[str, Any]:
     if not GROQ_API_KEY:
-        raise GroqUnavailableError("Groq is not configured. Add GROQ_API_KEY to the server environment.")
+        raise GroqUnavailableError(
+            "Groq is not configured. Add GROQ_API_KEY to Streamlit Cloud secrets or your local .env file."
+        )
     client = Groq(api_key=GROQ_API_KEY, timeout=API_TIMEOUT_SECONDS, max_retries=0)
     last_error = None
     for attempt in range(max_retries + 1):

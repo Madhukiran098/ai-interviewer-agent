@@ -52,7 +52,7 @@ def render_landing_page() -> None:
     <div class="landing-shell">
       <header class="site-header">
         <div class="container nav-wrap">
-          <a class="brand" href="?view=landing" target="_top" aria-label="AI Interviewer home">{_logo()}</a>
+          <a class="brand" href="?view=landing" aria-label="AI Interviewer home">{_logo()}</a>
           <nav class="desktop-nav" aria-label="Primary navigation">
             <a href="#home">Home</a>
             <a href="#how-it-works">How It Works</a>
@@ -61,9 +61,9 @@ def render_landing_page() -> None:
             <a href="#faq">FAQ</a>
           </nav>
           <div class="nav-actions">
-            <a class="nav-login" href="{login_url}" target="_top">Log in</a>
-            <a class="button button-demo" href="{demo_url}" target="_top">Try Demo</a>
-            <a class="button button-primary nav-cta" href="{signup_url}" target="_top">Create account</a>
+            <a class="nav-login" href="{login_url}">Log in</a>
+            <a class="button button-demo" href="{demo_url}">Try Demo</a>
+            <a class="button button-primary nav-cta" href="{signup_url}">Create account</a>
           </div>
           <details class="mobile-menu">
             <summary aria-label="Open navigation menu"><span></span><span></span><span></span></summary>
@@ -73,9 +73,9 @@ def render_landing_page() -> None:
               <a href="#features">Features</a>
               <a href="#benefits">Benefits</a>
               <a href="#faq">FAQ</a>
-              <a href="{login_url}" target="_top">Log in</a>
-              <a class="button button-demo" href="{demo_url}" target="_top">Try Demo</a>
-              <a class="button button-primary" href="{signup_url}" target="_top">Create account</a>
+              <a href="{login_url}">Log in</a>
+              <a class="button button-demo" href="{demo_url}">Try Demo</a>
+              <a class="button button-primary" href="{signup_url}">Create account</a>
             </nav>
           </details>
         </div>
@@ -89,9 +89,9 @@ def render_landing_page() -> None:
               <h1>Your Next Opportunity Starts With <span>One Interview.</span></h1>
               <p class="hero-lede">Practice real-world interviews with AI, discover your skill gaps, and get personalized feedback to become job-ready.</p>
               <div class="hero-actions">
-                <a class="button button-primary button-large" href="{dashboard_url}" target="_top">Start Your Interview</a>
+                <a class="button button-primary button-large" href="{dashboard_url}">Start Your Interview</a>
                 <a class="button button-secondary button-large" href="#how-it-works">Explore How It Works</a>
-                <a class="button button-demo button-large" href="{demo_url}" target="_top">Try Demo</a>
+                <a class="button button-demo button-large" href="{demo_url}">Try Demo</a>
               </div>
               <div class="trust-list">
                 <span>{ICON['clock']} 5-Minute Mock Interview</span>
@@ -204,7 +204,7 @@ def render_landing_page() -> None:
               <div class="eyebrow">Performance report</div>
               <h2>Don't Just Finish an Interview. Understand Your Performance.</h2>
               <p>Get actionable feedback that helps you improve after every interview.</p>
-              <a class="button button-primary" href="{dashboard_url}" target="_top">View the Interview</a>
+              <a class="button button-primary" href="{dashboard_url}">View the Interview</a>
             </div>
             <div class="report-preview">
               <div class="report-header">
@@ -238,13 +238,13 @@ def render_landing_page() -> None:
                 <div class="mode-icon">{ICON['video']}</div>
                 <div><span class="mode-label">Video Interview</span><h3>Practise verbal responses</h3></div>
                 <ul><li>Interact with an AI interviewer avatar</li><li>Experience a more realistic interview environment</li><li>Powered by Beyond Presence</li></ul>
-                <a class="button button-primary" href="{dashboard_url}" target="_top">Start Interview</a>
+                <a class="button button-primary" href="{dashboard_url}">Start Interview</a>
               </article>
               <article class="mode-card">
                 <div class="mode-icon">{ICON['chat']}</div>
                 <div><span class="mode-label">Text Interview</span><h3>Focus on answer structure</h3></div>
                 <ul><li>Answer questions through a chat interface</li><li>Review and refine your written responses</li><li>Receive the app-generated scorecard and answer feedback</li></ul>
-                <a class="button button-secondary" href="{dashboard_url}" target="_top">Start Interview</a>
+                <a class="button button-secondary" href="{dashboard_url}">Start Interview</a>
               </article>
             </div>
           </div>
@@ -291,14 +291,14 @@ def render_landing_page() -> None:
         <section class="cta-section">
           <div class="container cta-inner">
             <div><div class="eyebrow light">Start preparing</div><h2>Your Next Interview Could Be Your Best One.</h2><p>Take five minutes to understand your strengths, improve your answers, and prepare for your next opportunity.</p></div>
-            <a class="button button-white button-large" href="{dashboard_url}" target="_top">Go to Dashboard</a>
+            <a class="button button-white button-large" href="{dashboard_url}">Go to Dashboard</a>
           </div>
         </section>
       </main>
 
       <footer>
         <div class="container footer-grid">
-          <div><a class="brand footer-brand" href="?view=landing" target="_top">{_logo()}</a><p>A resume-aware mock interview experience for focused, practical preparation.</p></div>
+          <div><a class="brand footer-brand" href="?view=landing">{_logo()}</a><p>A resume-aware mock interview experience for focused, practical preparation.</p></div>
           <nav aria-label="Footer navigation"><strong>Explore</strong><a href="#how-it-works">How It Works</a><a href="#features">Features</a><a href="#faq">FAQ</a></nav>
           <div class="footer-copyright"><strong>AI Interviewer</strong><p>&copy; 2026 AI Interviewer</p></div>
         </div>
